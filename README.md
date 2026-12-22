@@ -48,6 +48,7 @@ Bv. aldoni per [pull request](https://github.com/Esperanto/projektoj/edit/master
 - **[platformoj](https://github.com/AndreasKueck/platformoj)** - Informoj pri projektoj celantaj kreadon aŭ funkciigadon de platformo por esperantistoj ekster BlueSky, Discord, Facebook, Google Groups, Instagram, Mastodon, Reddit, Snapchat, Telegram, TikTok, X kaj Youtube
 - **[Esperanto-SRT](https://github.com/BitsAndDopamine/Esperanto-SRT/)** - Krei srt-dosierojn el Esperantaj mp3-dosieroj
 - **[verda-stelo](https://github.com/Hadewin666/verda-stelo)** - Libera Duolingo-eca lern-apo por Esperanto, por germanlingvanoj
+- **[nombro](https://github.com/AndreasKueck/nombro)** *([🌐Retejo](https://andreaskueck.github.io/nombro/nombro.html))* - retformularo, per kiu povas taksi uzanto la nombron de Esperanto-parolantoj per diversaj metodoj; el ili estas tiu prezentata en artikolo "[Frekvencoj de Esperantistoj en ĉiuj landoj](https://svendvnielsen.wordpress.com/2016/12/18/la-frekvenco-de-esperantistoj-en-ciuj-landoj/)" de [Svend Vendelbo Nielsen](https://gist.github.com/svendvn), 2016-12-18
  
 ## 🧩 Kromprogramoj (addons):
 

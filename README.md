@@ -105,6 +105,7 @@ Bv. aldoni per [pull request](https://github.com/Esperanto/projektoj/edit/master
 - **[transskribi](https://github.com/AndreasKueck/transskribi)** - Skripto uzebla kadre de la krozila kromprogramo Tampermonkey kaj ebliganta transskribon de sono venanta de krozila langeto
 - **[akvo](https://github.com/AndreasKueck/akvo)** *([🌐Retejo](https://gist.github.com/AndreasKueck/a62016ed4c3efaa477691de06af8d794))* - Prognozi akvonivelojn per la harmona prezento de neegalaĵoj kaj harmona metodo
 - **[flupauzo](https://github.com/AndreasKueck/flupauzo)** - Programpako, por prognozi akvonivelojn, neenrete funkcianta per komandlinia enigo kadre de la Android-a apo Termux kaj baziĝanta sur programpako slackwater
+- **[pluvo](https://github.com/AndreasKueck/pluvo)** - Makroo de la Android-a apo MacroDroid, por lasi sin sciigi pri pluvo aŭ alia precipitaĵo
 
 ## 📜 Vortlistoj:
 
